@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Papelería Tady</title>
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h1>Papelería Tady</h1>
+            <p>Pequeños detalles, grandes ideas</p>
+        </div>
+
+        <nav>
+            
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#nosotras">Sobre nosotras</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#pedido">Pedido</a></li>
+
+                <li>
+                    <a href="#lista-carrito">
+                🛒 Carrito:<span id="contador-carrito">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <section id="inicio" class="inicio">
+            <div class="inicio-texto">
+                <h2>¡Bienvenido a Papelería Tady!</h2>
+
+                <p>
+                    <a href="#productos" class="boton">Explorar productos</a>
+                </p>
+            </div>
+        </section>
+
+        <section id="productos" class="productos">
+            <h2>Nuestros productos</h2>
+
+            <p>Descubre nuestros artículos favoritos de papelería.</p>
+            
+            <div class="controles-catalogo">
+                <input
+                type="search"
+                id="buscador"
+                placeholder="Buscar un producto..."
+                >
+            </div>
+            <div id="catalogo" class="catalogo">
+                 <article class="producto">
+                    <img src="Imagenes/cuadernos.jpg" alt="Cuadernos pastel">
+                    <h3>Cuadernos pastel</h3>
+                    <p>Cuadernos de diseño delicado y hojas rayadas.</p>
+                    <p class="precio">$18.000</p>
+                    <button type="button">Agregar al carrito</button>
+                 </article>
+
+                 <article class="producto">
+                    <img src="Imagenes/agenda.jpg" alt="Agenda semanal">
+                    <h3>Agenda semanal</h3>
+                    <p>Organiza tus actividades y pendientes.</p>
+                    <p class="precio">$25.000</p>
+                    <button type="button">Agregar al carrito</button>
+                 </article>
+
+                 <article class="producto">
+                    <img src="Imagenes/lapiceros.jpg" alt="Set de lapiceros">
+                    <h3>Set de lapiceros</h3>
+                    <p>Lapiceros de colores para tus apuntes.</p>
+                    <p class="precio">$12.000</p>
+                    <button type="button">Agregar al carrito</button>
+                 </article>
+
+                 <article class="producto">
+                    <img src="Imagenes/resaltadores.jpg" alt="Resaltadores pastel">
+                    <h3>Resaltadores pastel</h3>
+                    <p>Resaltadores ideales para estudiar.</p>
+                    <p class="precio">$15.000</p>
+                    <button type="button">Agregar al carrito</button>
+                 </article>
+
+                 <article class="producto">
+                    <img src="Imagenes/organizador.jpg" alt="Organizador de escritorio">
+                    <h3>Organizador de escritorio</h3>
+                    <p>Mantén tus materiales ordenados y a la mano.</p>
+                    <p class="precio">$28.000</p>
+                    <button type="button">Agregar al carrito</button>
+                 </article>
+
+                 <article class="producto">
+                    <img src="Imagenes/stickers.jpg" alt="Stickers decorativos">
+                    <h3>Stickers decorativos</h3>
+                    <p>Decora tus cuadernos y agendas con creatividad.</p>
+                    <p class="precio">$8.000</p>
+                    <button type="button">Agregar al carrito</button>
+                 </article>
+
+                 <article class="producto">
+                    <img src="Imagenes/cintas.jpg" alt="Cintas decorativas">
+                    <h3>Cintas decorativas</h3>
+                    <p>Dale un toque especial a tus proyectos.</p>
+                    <p class="precio">$10.000</p>
+                    <button type="button">Agregar al carrito</button>
+                 </article>
+
+                 <article class="producto">
+                    <img src="Imagenes/portalapices.jpg" alt="Portalápices">
+                    <h3>Portalápices</h3>
+                    <p>Organiza tus lapiceros y útiles de escritura.</p>
+                    <p class="precio">$16.000</p>
+                    <button type="button">Agregar al carrito</button>
+                </article>
+
+            </div>
+            <div id="lista-carrito">
+                <h2>Mi carrito de compras 🛒</h2>
+                <ul id="productos-carrito"></ul>
+                <p>Total: $<span id="total-carrito">0</span></p>
+            </div>
+        </section>
+        <section id="pedido" class="pedido">
+            <h2>Realiza tu pedido ❤️</h2>
+            <p>Completa tus datos para solicitar tus productos.</p>
+            <form id="formulario-pedido">
+                <label for="nombre-cliente">Nombre completo:</label>
+                <input type="text" id="nombre-cliente" placeholder="Escribe tu nombre" required>
+
+                <label for="correo-cliente">Correo electrónico:</label>
+                <input type="email" id="correo-cliente" placeholder="ejemplo@gmail.com" required>
+
+                <label for="dirección-cliente">Dirección de entrega:</label>
+                <input type="text" id="dirección-cliente" placeholder="Escribe tu dirección" required>
+
+                <button type="submit">Realizar pedido</button>
+            </form>
+            <p id="mensaje-pedido"></p>
+        </section>
+
+        <section id="nosotras" class="nosotras">
+            <h2>Sobre nosotras</h2>
+
+            <p>
+                Somos Papelería Tady, un espacio creado para los amantes de la creatividad, la organización y  los pequeños detalles.
+            </p>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Contáctanos</h2>
+            <p>¿Tienes alguna pregunta? Escríbenos.</p>
+            <form id="formulario-contacto">
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@gmail.com" required>
+
+                 <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Papelería Tady. Todos los derechos reservados.</p>
+        <p>Creado con cariño y mucho amor para los amantes de la papelería.</p>
+    </footer>
+
+    <script src="JavaScript/script.js"></script>
+</body>
+</html>
