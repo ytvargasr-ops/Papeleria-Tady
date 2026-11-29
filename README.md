@@ -34,13 +34,31 @@ Desarrollar una página web utilizando HTML5, CSS3 y JavaScript, aplicando los c
 ## Autoras y definición de roles
 
 Proyecto académico desarrollado por:
--**Sandy María Torres Bacca** 
-**Código: 0050015**
-**Rol Diseño y estructura de la página web** Encargada de desarrollar la estructura HTML5, organizar las secciones y el catálogo de productos, diseñar la página mediante CSS3 y adaptar su presentación a dispositivos móviles.
--**Yenny Tatiana Vargas Rivera**
-**Código: 0050001**
-**Rol Programación y funcionalidad** Encargada de desarrollar las funciones con JavaScript, implementar el buscador, el carrito de compras, el cálculo de precios, la eliminación de productos y la validación del formulario de pedidos.
 
+### 1. Sandy María Torres Bacca
+
+**Código:** 0050015
+
+**Rol:** Diseño y estructura de la página web.
+
+**Responsabilidades:**
+- Desarrollar la estructura HTML5.
+- Organizar las secciones y el catálogo de productos.
+- Diseñar la página mediante CSS3.
+- Adaptar la presentación a dispositivos móviles.
+
+### 2. Yenny Tatiana Vargas Rivera
+
+**Código:** 0050001
+
+**Rol:** Programación y funcionalidad.
+
+**Responsabilidades:**
+- Desarrollar las funciones con JavaScript.
+- Implementar el buscador de productos.
+- Crear el carrito de compras.
+- Programar el cálculo de precios y la eliminación de productos.
+- Validar el formulario de pedidos.
 
 ## Año
 
